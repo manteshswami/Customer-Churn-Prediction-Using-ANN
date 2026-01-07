@@ -134,11 +134,11 @@ The project includes an interactive Streamlit app that allows users to:
 
 #### 🔹 Streamlit App Interface
 
-<img src=".\streamlit_interfacepng.png" width="800"/>
+<img src=".\streamlit_interfacepng.png" width="700"/>
 
 #### 🔹 Churn Prediction Result
 
-<img src=".\streamlit_pred_Interface.png" width="800"/>
+<img src=".\streamlit_pred_Interface.png" width="700"/>
 
 ---
 
